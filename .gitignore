@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+.pycache/
+.venv/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+vite.config.d.ts
+vite.config.js
+npm-debug.log*
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
+
+# Environment
+.env
+.env.local
